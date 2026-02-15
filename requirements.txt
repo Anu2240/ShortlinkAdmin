@@ -1,0 +1,7 @@
+pyrogram
+tgcrypto
+motor
+redis
+aiohttp
+python-dotenv
+psutil
